@@ -1,4 +1,6 @@
-# Proposal
+Note: this is a draft proposal / experiment. If all goes well, it may become an official GopherJS proposal, but it isn't yet.
+
+# Proposal draft
 
 Motivation: https://github.com/gopherjs/gopherjs/issues/693.
 
