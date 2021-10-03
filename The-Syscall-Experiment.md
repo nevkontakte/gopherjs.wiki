@@ -29,7 +29,7 @@ Motivation: https://github.com/gopherjs/gopherjs/issues/693.
 
 Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
 
-  - [ ] PoC: All standard library tests pass with `js/wasm` build tags.
+  - [x] PoC: All standard library tests pass with `js/wasm` build tags.
   - [ ] Evaluate existing standard library overlays or skipped tests that can be removed.
   - [ ] Check fallbacks in the browser (for file operations in particular).
   - [ ] Check if callback-based call stacks can be improved.
