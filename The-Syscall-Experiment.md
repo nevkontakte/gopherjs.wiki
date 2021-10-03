@@ -2,6 +2,8 @@
 
 Motivation: https://github.com/gopherjs/gopherjs/issues/693.
 
+  - OS interaction and syscalls are mainly supported via upstream wasm shims over Node APIs.
+    - Optional: fallback to the `node_syscall` extension for other calls, if the extension is loaded.
   - All standard library packages are built with GOOS=js GOARCH=wasm to maximize code reuse with upstream.
   - All user code is built with GOOS=js GOARCH=ecmascript.
   - Build tag gopherjs is always set.
