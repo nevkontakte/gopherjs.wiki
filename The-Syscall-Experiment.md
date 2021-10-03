@@ -1,0 +1,40 @@
+# Proposal
+
+Motivation: https://github.com/gopherjs/gopherjs/issues/693.
+
+  - All standard library packages are built with GOOS=js GOARCH=wasm to maximize code reuse with upstream.
+  - All user code is built with GOOS=js GOARCH=ecmascript.
+  - Build tag gopherjs is always set.
+
+# Pros
+
+  - Wasm runtime has a lot of similarity to GopherJS, we can reuse more upstream code.
+  - Build results are independent from the host OS. Users can use build code with gopherjs under Linux, Windows or OS X and get the same results (this also improves support experience).
+  - No need to build a C++ extension to do File I/O on NodeJS.
+
+# Cons
+
+  - This can be considered a breaking change: build tags change, some syscalls may cease to work.
+
+# Open questions
+
+  - How do we version the change? If we are to go to 2.x, we'll have to update all import paths.
+  - What do we do with the node_syscall extension?
+    - Deprecate and delete it?
+    - Use it as a fallback for syscalls that wasm doesn't support?
+    - Enable it with build tags or by default?
+  - Do we want to support old GOOS/GOARCH combinations?
+
+# Experiment checklist
+
+Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
+
+  - [ ] PoC: All standard library tests pass with `js/wasm` build tags.
+  - [ ] Evaluate existing standard library overlays or skipped tests that can be removed.
+  - [ ] Check fallbacks in the browser (for file operations in particular).
+  - [ ] Check if callback-based call stacks can be improved.
+  - [ ] Test builds under Windows.
+  - [ ] Set correct build tags for stdlib and user code.
+  - [ ] Cleanup unnecessary package tweaks in the build system.
+  - [ ] Cleanup FIXMEs.
+  - [ ] Make a comprehensive list of things that are fixed or broken by the change.
