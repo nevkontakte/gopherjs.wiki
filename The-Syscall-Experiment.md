@@ -41,4 +41,6 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [ ] Set correct build tags for stdlib and user code.
   - [ ] Cleanup unnecessary package tweaks in the build system.
   - [ ] Cleanup FIXMEs.
+  - [ ] Cleanup TestNativesDontImportExtraPackages.
+  - [ ] Set up stdlib tests under old and new GOOS/GOARCH.
   - [ ] Make a comprehensive list of things that are fixed or broken by the change.
