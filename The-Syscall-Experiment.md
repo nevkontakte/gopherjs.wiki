@@ -36,7 +36,7 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [x] PoC: All standard library tests pass with `js/wasm` build tags.
   - [ ] Evaluate existing standard library overlays or skipped tests that can be removed.
   - [ ] `net`: Enable fake networking in tests only.
-  - [ ] `net/http`: backport `XMLHttpRequest` transport.
+  - [ ] `net/http`: backport `XMLHttpRequest` transport. Allow disabling unneeded transports at build time. Make sure DCE works correctly.
   - [ ] Check fallbacks in the browser (for file operations in particular).
   - [ ] Check if callback-based call stacks can be improved.
   - [ ] Test builds under Windows.
