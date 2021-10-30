@@ -29,4 +29,4 @@
 
 `crypto/ed25519/internal/edwards25519/field`:
 
-  - TestAliasing (431.20s)
+  - TestAliasing (431.20s) -> (182.69s)
