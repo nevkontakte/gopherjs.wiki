@@ -2,12 +2,11 @@
 
 Total in non-short mode: 274.670s
 
-  - TestExp (9.70s)
-  - TestIssue45910 (83.82s)
-  - TestProbablyPrime (20.26s)
-  - TestNatDiv (136.82s)
-  - TestSqr (11.38s)
-  - TestExp (9.70s)
+  - TestExp (5.42s)
+  - TestIssue45910 (53.87s)
+  - TestProbablyPrime (58.24s)
+  - TestNatDiv (100.38s)
+  - TestSqr (7.72s)
 
 `crypto/ed25519/internal/edwards25519`
 
