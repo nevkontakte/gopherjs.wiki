@@ -1,6 +1,7 @@
 `math/big`:
 
 Total in non-short mode: 274.670s
+ - After Mul32 optimization: 228.619s
 
   - TestExp (5.42s)
   - TestIssue45910 (53.87s)
