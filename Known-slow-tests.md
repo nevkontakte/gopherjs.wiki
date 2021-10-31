@@ -1,5 +1,7 @@
 `math/big`:
 
+Total in non-short mode: 274.670s
+
   - TestExp (9.70s)
   - TestIssue45910 (83.82s)
   - TestProbablyPrime (20.26s)
