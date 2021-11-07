@@ -46,3 +46,4 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [ ] Cleanup TestNativesDontImportExtraPackages.
   - [ ] Set up stdlib tests under old and new GOOS/GOARCH.
   - [ ] Make a comprehensive list of things that are fixed or broken by the change.
+  - [ ] Filter runtime stack trace up to goroutine scheduler.
