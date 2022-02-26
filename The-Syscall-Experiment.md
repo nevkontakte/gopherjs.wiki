@@ -34,7 +34,8 @@ Motivation: https://github.com/gopherjs/gopherjs/issues/693.
 Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
 
   - [x] PoC: All standard library tests pass with `js/wasm` build tags.
-  - [ ] Evaluate existing standard library overlays or skipped tests that can be removed.
+  - [x] Evaluate existing standard library overlays or skipped tests that can be removed.
+    - `net`, `net/http`, `os`, `syscall` and `syscall/js` packages now pass tests. Can probably do with more packages.
   - [ ] `net`: Enable fake networking in tests only.
   - [ ] `net/http`: backport `XMLHttpRequest` transport. Allow disabling unneeded transports at build time. Make sure DCE works correctly.
   - [ ] Check fallbacks in the browser (for file operations in particular).
