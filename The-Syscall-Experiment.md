@@ -42,7 +42,7 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
     - `XMLHttpRequest` is used as a fallback if Fetch API is not available. 
     - We drop our own implementation of Fetch API transport in favor of the one from standard library.
     - There is a potential to reduce generated code size if we disable fallbacks to the default roudtripper, but that violates the contract. We can investigate this later.
-  - [ ] Check fallbacks in the browser (for file operations in particular).
+  - [x] Check fallbacks in the browser (for file operations in particular).
   - [ ] Check if callback-based call stacks can be improved.
   - [ ] Test builds under Windows.
   - [ ] Set correct build tags for stdlib and user code.
