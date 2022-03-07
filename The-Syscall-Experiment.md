@@ -44,11 +44,11 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
     - There is a potential to reduce generated code size if we disable fallbacks to the default roudtripper, but that violates the contract. We can investigate this later.
   - [x] Check fallbacks in the browser (for file operations in particular).
   - [ ] Check if callback-based call stacks can be improved.
-  - [ ] Test builds under Windows.
   - [ ] Set correct build tags for stdlib and user code.
   - [ ] Cleanup unnecessary package tweaks in the build system.
   - [ ] Cleanup FIXMEs.
   - [ ] Cleanup TestNativesDontImportExtraPackages.
+  - [ ] Filter runtime stack trace up to goroutine scheduler.
+  - [ ] Test builds under Windows.
   - [ ] Set up stdlib tests under old and new GOOS/GOARCH.
   - [ ] Make a comprehensive list of things that are fixed or broken by the change.
-  - [ ] Filter runtime stack trace up to goroutine scheduler.
