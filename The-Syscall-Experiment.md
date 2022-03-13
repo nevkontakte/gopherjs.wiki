@@ -45,6 +45,8 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [x] Check fallbacks in the browser (for file operations in particular).
   - [x] Check if callback-based call stacks can be improved.
     - TL;DR: Not really. For details see "Appendix: async call stacks".
+  - [ ] Disable CGo.
+  - [ ] Set Compiler to gopherjs, always set gopherjs build tag.
   - [ ] Set correct build tags for stdlib and user code.
   - [ ] Cleanup unnecessary package tweaks in the build system.
   - [ ] Cleanup FIXMEs.
