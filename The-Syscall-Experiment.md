@@ -48,6 +48,7 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [ ] Disable CGo.
   - [ ] Set Compiler to gopherjs, always set gopherjs build tag.
   - [ ] Set correct build tags for stdlib and user code.
+  - [ ] Investigate whether we can maintain some compatibility with the node syscall module for now.
   - [ ] Cleanup unnecessary package tweaks in the build system.
   - [ ] Cleanup FIXMEs.
   - [ ] Cleanup TestNativesDontImportExtraPackages.
