@@ -50,7 +50,7 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [x] Set correct build tags for stdlib and user code.
   - [x] Investigate whether we can maintain some compatibility with the node syscall module for now.
   - [x] Cleanup unnecessary package tweaks in the build system.
-  - [ ] Cleanup overlays for targets other than `js/wasm`.
+  - [x] Cleanup overlays for targets other than `js/wasm`.
   - [ ] Cleanup FIXMEs.
   - [ ] Cleanup TestNativesDontImportExtraPackages.
   - [ ] Filter runtime stack trace up to goroutine scheduler.
