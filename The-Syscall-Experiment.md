@@ -55,7 +55,8 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [x] Cleanup TestNativesDontImportExtraPackages.
   - ~[ ] Filter runtime stack trace up to goroutine scheduler.~
     - This is out of scope for this change, since it was the case prior to it already.
-  - [ ] Test builds under Windows.
+  - [x] Test builds under Windows.
+  - [ ] Add a CircleCI smoke test for Windows and OSX
   - ~[ ] Set up stdlib tests under old and new GOOS/GOARCH.~
     - No longer relevant, since we pinned stdlib to `js/wasm`.
   - [ ] Make a comprehensive list of things that are fixed or broken by the change.
