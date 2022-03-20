@@ -51,11 +51,13 @@ Code: https://github.com/nevkontakte/gopherjs/tree/syscall2
   - [x] Investigate whether we can maintain some compatibility with the node syscall module for now.
   - [x] Cleanup unnecessary package tweaks in the build system.
   - [x] Cleanup overlays for targets other than `js/wasm`.
-  - [ ] Cleanup FIXMEs.
+  - [x] Cleanup FIXMEs.
   - [x] Cleanup TestNativesDontImportExtraPackages.
-  - [ ] Filter runtime stack trace up to goroutine scheduler.
+  - ~[ ] Filter runtime stack trace up to goroutine scheduler.~
+    - This is out of scope for this change, since it was the case prior to it already.
   - [ ] Test builds under Windows.
-  - [ ] Set up stdlib tests under old and new GOOS/GOARCH.
+  - ~[ ] Set up stdlib tests under old and new GOOS/GOARCH.~
+    - No longer relevant, since we pinned stdlib to `js/wasm`.
   - [ ] Make a comprehensive list of things that are fixed or broken by the change.
 
 
